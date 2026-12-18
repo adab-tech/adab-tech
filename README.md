@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Adamu Danjuma Abubakar, speech and language research" src="assets/banner-light.svg" width="100%">
+  <img alt="Adamu Abubakar, speech and language research" src="assets/banner-light.svg" width="100%">
 </picture>
 
 ## Speech AI and research engineering
 
-I build speech systems for African languages, with a focus on Hausa and low-resource NLP. I defended my doctoral dissertation at the University of Alabama, where my research connects computational phonetics, speech synthesis, and digital humanities.
+I build speech systems for African languages, with a focus on Hausa and low-resource NLP. I earned my PhD at the University of Alabama in December 2026, where my research connects computational phonetics, speech synthesis, and digital humanities. I bring a linguist's and literary scholar's ear to AI: tone, orthography and the voices of the communities whose languages these systems serve.
 
 **Open to roles in speech AI, applied ML, and research engineering.**
 
