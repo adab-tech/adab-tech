@@ -35,6 +35,12 @@ A searchable index of scholarships, fellowships, grants, and jobs. I built the s
 
 [Browse opportunities](https://globalopportunities.app/)
 
+### [Bama Pick Me](https://github.com/adab-tech/bama-pickme)
+
+A free donation and request board for University of Alabama students. Donors post items, seekers post what they need, and claiming an item opens a private chat to arrange the pickup. Handoffs happen at public campus safe zones, other pickup pins are blurred until a handoff is set, and an automatic check flags listings that ask for payment or outside links. Built with Kotlin, Jetpack Compose and Firebase; Android and iOS apps are in development.
+
+[Try the demo](https://bama-pick-me-demo.adab-tech.chatgpt.site/)
+
 ### [Constellation](https://github.com/adab-tech/rare-disease-atlas-41a921d6)
 
 A rare-disease knowledge graph prototype built at the 7th Global AI Hackathon. It explores links between conditions, genes, and phenotypes through an interactive D3 graph, with symptom-term matching that runs in the browser.
