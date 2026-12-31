@@ -9,7 +9,7 @@ I am a computational linguist and scholar of French and Francophone Studies work
 
 As the founder of Murya, I build Hausa speech and language technologies, including text-to-speech (TTS), linguistic data resources, pronunciation and prosody workflows, and human-in-the-loop language evaluation. My approach combines hands-on language technology development with the linguistic, cultural and social knowledge needed to make AI systems work meaningfully across languages.
 
-I hold a PhD in Romance Languages from the University of Alabama (December 2026). My academic research focuses on French and Francophone literature, women's writing in Central Africa, multilingualism, translation and digital humanities. This humanities foundation informs my work in language AI; my industry focus is language-centered AI and speech technology, not generic software engineering or general-purpose machine learning.
+I earned a PhD in Romance Languages from the University of Alabama in December 2026. My academic research focuses on French and Francophone literature, women's writing in Central Africa, multilingualism, translation and digital humanities. This humanities foundation informs my work in language AI; my industry focus is language-centered AI and speech technology, not generic software engineering or general-purpose machine learning.
 
 **Open to:** computational linguistics and speech AI roles; multilingual and low-resource NLP research; language data, model evaluation and localization collaborations; and academic teaching and research in French and Francophone Studies, literature and digital humanities.
 
